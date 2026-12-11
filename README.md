@@ -2,7 +2,7 @@
 
 ### 💻 Software Developer @ Microbotware Technologies · 🤖 AI-Assisted Developer
 
-**React • Laravel • Python • Flutter • REST APIs • AWS**
+**React • Next.js • Python • Flutter • REST APIs • AWS**
 
 🎓 B.Sc. Computer Science Graduate · 💼 Software Developer · 🤖 AI-Assisted Developer · 📍 Villupuram, India
 
@@ -64,7 +64,7 @@ Working on existing production applications, contributing to feature development
 ### ⚙️ Backend
 
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
+<!--![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)-->
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
 ![Django REST Framework](https://img.shields.io/badge/DRF-A30000?style=for-the-badge&logo=django&logoColor=white)
